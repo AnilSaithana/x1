@@ -1,13 +1,13 @@
-package com.example.x1;
+package com.example.app1;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class X1Application {
+public class App1Application {
 
 	public static void main(String[] args) {
-		SpringApplication.run(X1Application.class, args);
+		SpringApplication.run(App1Application.class, args);
 	}
 
 }
